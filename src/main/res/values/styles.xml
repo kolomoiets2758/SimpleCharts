@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Widget.Chart.RingProgressChart" parent="">
+        <item name="backgroundColor">?attr/colorOutlineVariant</item>
+        <item name="foregroundColor">?attr/colorPrimary</item>
+        <item name="guideLineEnabled">false</item>
+        <item name="progress">25</item>
+        <item name="startAngle">225</item>
+        <item name="strokeWidth">24dp</item>
+        <item name="sweepAngle">270</item>
+    </style>
+
+    <style name="Widget.Chart.LinearProgressChart" parent="">
+        <item name="android:paddingStart">4dp</item>
+        <item name="android:paddingEnd">4dp</item>
+        <item name="backgroundColor">?attr/colorOutlineVariant</item>
+        <item name="foregroundColor">?attr/colorPrimary</item>
+        <item name="progress">5</item>
+        <item name="progressMin">0</item>
+        <item name="progressMax">100</item>
+    </style>
+
+    <!-- SimpleRadarChart -->
+    <style name="Widget.Chart.SimpleRadarChart.Primary" parent="">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+        <item name="vertexColor">?attr/colorPrimary</item>
+        <item name="fillStrokeColor">?attr/colorPrimary</item>
+        <item name="android:fillColor">?attr/colorPrimary</item>
+    </style>
+
+    <style name="Widget.Chart.SimpleRadarChart.Secondary" parent="">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+        <item name="vertexColor">?attr/colorSecondary</item>
+        <item name="fillStrokeColor">?attr/colorSecondary</item>
+        <item name="android:fillColor">?attr/colorSecondary</item>
+    </style>
+
+    <style name="Widget.Chart.SimpleRadarChart.Tertiary" parent="">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+        <item name="vertexColor">?attr/colorTertiary</item>
+        <item name="fillStrokeColor">?attr/colorTertiary</item>
+        <item name="android:fillColor">?attr/colorTertiary</item>
+    </style>
+</resources>

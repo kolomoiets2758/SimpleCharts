@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <attr name="foregroundColor" format="color" />
+    <attr name="backgroundColor" format="color" />
+
+    <attr name="progress" format="float" />
+
+    <attr name="startAngle" format="float" />
+    <attr name="strokeWidth" format="dimension" />
+
+    <attr name="guideLineEnabled" format="boolean" />
+    <attr name="guideLineLength" format="float" />
+
+    <declare-styleable name="SectorProgressView">
+        <attr name="backgroundColor" />
+        <attr name="foregroundColor" />
+        <attr name="progress" />
+        <attr name="startAngle" />
+    </declare-styleable>
+
+    <declare-styleable name="RingProgressView">
+        <attr name="backgroundColor" />
+        <attr name="foregroundColor" />
+        <attr name="strokeWidth" />
+        <attr name="progress" />
+        <attr name="startAngle" />
+        <attr name="guideLineEnabled" />
+        <attr name="guideLineLength" />
+
+        <attr name="sweepAngle" format="float"/>
+    </declare-styleable>
+
+    <declare-styleable name="ProgressBarView">
+        <attr name="backgroundColor" />
+        <attr name="foregroundColor" />
+        <attr name="progress" />
+        <attr name="progressMin" format="float" />
+        <attr name="progressMax" format="float" />
+        <attr name="strokeWidth" />
+    </declare-styleable>
+
+    <declare-styleable name="SimpleRadarView">
+        <attr name="android:strokeColor" format="color" />
+        <attr name="android:fillColor" format="color" />
+        <attr name="android:textColor" format="color" />
+        <attr name="fillStrokeColor" format="color" />
+        <attr name="vertexColor" format="color" />
+        <attr name="android:strokeWidth" format="float" />
+        <attr name="android:textSize" format="dimension" />
+    </declare-styleable>
+
+</resources>
